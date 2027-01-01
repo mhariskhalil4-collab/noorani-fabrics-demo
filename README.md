@@ -4,6 +4,12 @@ A demo e-commerce store for a cloth business, built by Muhammad Haris Khalil. Th
 
 **Live demo:** https://noorani-fabrics-ten.vercel.app
 
+## Screenshots
+
+| Desktop View | Mobile View |
+| :---: | :---: |
+| ![Desktop Home](screenshots/desktop-home.png) | ![Mobile Home](screenshots/mobile-home.png) |
+
 ## Features
 
 - 80-product catalog with categories
@@ -14,6 +20,10 @@ A demo e-commerce store for a cloth business, built by Muhammad Haris Khalil. Th
 ## Built with
 
 React · TypeScript · Tailwind CSS · Supabase
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
 
 ## Contact
 
